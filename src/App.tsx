@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Why from "./components/Why";
+import FadeContent from "./components/ui/fade-content";
 
 export default function App() {
   return (
@@ -11,11 +12,19 @@ export default function App() {
       <Header />
       <main id="top">
         <Hero />
-        <Apps />
-        <Why />
-        <Faq />
+        <FadeContent effect="focus" duration={0.9} threshold={0.12}>
+          <Apps />
+        </FadeContent>
+        <FadeContent effect="focus" duration={0.9} threshold={0.12}>
+          <Why />
+        </FadeContent>
+        <FadeContent effect="focus" duration={0.9} threshold={0.12}>
+          <Faq />
+        </FadeContent>
       </main>
-      <Footer />
+      <FadeContent effect="fade" duration={0.8} threshold={0.05}>
+        <Footer />
+      </FadeContent>
     </>
   );
 }
