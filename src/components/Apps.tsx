@@ -3,7 +3,6 @@ import { HexagonPattern } from "@/components/ui/hexagon-pattern";
 import { useIsLight } from "@/lib/use-is-light";
 import SpecularButton from "@/components/ui/specular-button";
 import FlexCarousel from "@/components/ui/flex-carousel";
-import Pricing from "./Pricing";
 import Section from "./Section";
 
 export default function Apps() {
@@ -30,7 +29,6 @@ export default function Apps() {
           captureWheel={false}
         />
       </div>
-      <Pricing />
     </>
   );
 }
