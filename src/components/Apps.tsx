@@ -68,8 +68,8 @@ function AppsList() {
                   textColor="var(--ink)"
                   lineColor={light ? "#2d5bff" : "#ffffff"}
                   baseColor={light ? "#0b0e1a" : "#8c94a8"}
-                  tint={light ? "#0b0e1a" : "#ffffff"}
-                  tintOpacity={0.05}
+                  tint="var(--panel)"
+                  tintOpacity={1}
                   className="!shadow-none"
                   onClick={() =>
                     a.external
