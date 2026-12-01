@@ -72,40 +72,38 @@ interface AnchorProps {
 
 const THEMES: Record<string, Record<string, string>> = {
   dark: {
-    '--cn-panel': 'rgba(38, 35, 46, 0.72)',
-    '--cn-solid': '#26232e',
-    '--cn-edge': 'rgba(255, 255, 255, 0.08)',
-    '--cn-highlight': 'rgba(255, 255, 255, 0.07)',
-    '--cn-shadow': '0 24px 48px -20px rgba(0, 0, 0, 0.8), 0 6px 16px -8px rgba(0, 0, 0, 0.5)',
-    '--cn-text': '#f4f4f5',
-    '--cn-muted': 'rgba(244, 244, 245, 0.56)',
-    '--cn-hover': 'rgba(255, 255, 255, 0.06)',
-    '--cn-ring': 'rgba(244, 244, 245, 0.55)',
-    '--cn-tile': 'linear-gradient(180deg, #34303d 0%, #27242f 100%)',
-    '--cn-tile-rim':
-      'inset 0 0 0 1px rgba(255, 255, 255, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 4px 10px -4px rgba(0, 0, 0, 0.6)',
-    '--cn-cta': 'linear-gradient(180deg, #ffffff 0%, #ebebf0 100%)',
-    '--cn-cta-ink': '#121016',
-    '--cn-cta-shadow': 'inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 6px 16px -6px rgba(0, 0, 0, 0.6)',
-    '--cn-cta-hover': 'brightness(0.94)'
+    '--cn-panel': 'rgba(10, 13, 24, 0.82)',
+    '--cn-solid': '#0a0d18',
+    '--cn-edge': 'rgba(236, 239, 247, 0.12)',
+    '--cn-highlight': 'transparent',
+    '--cn-shadow': 'none',
+    '--cn-text': '#eceff7',
+    '--cn-muted': '#8c94a8',
+    '--cn-hover': 'rgba(45, 91, 255, 0.14)',
+    '--cn-ring': '#19b8ff',
+    '--cn-tile': '#111729',
+    '--cn-tile-rim': 'inset 0 0 0 1px rgba(236, 239, 247, 0.08)',
+    '--cn-cta': '#2d5bff',
+    '--cn-cta-ink': '#ffffff',
+    '--cn-cta-shadow': 'none',
+    '--cn-cta-hover': 'brightness(1.12)'
   },
   light: {
-    '--cn-panel': 'rgba(244, 244, 246, 0.84)',
-    '--cn-solid': '#f4f4f6',
-    '--cn-edge': 'rgba(24, 24, 27, 0.07)',
-    '--cn-highlight': 'rgba(255, 255, 255, 0.95)',
-    '--cn-shadow': '0 24px 48px -24px rgba(24, 24, 27, 0.3), 0 6px 16px -10px rgba(24, 24, 27, 0.16)',
-    '--cn-text': '#18181b',
-    '--cn-muted': 'rgba(24, 24, 27, 0.56)',
-    '--cn-hover': 'rgba(24, 24, 27, 0.05)',
-    '--cn-ring': 'rgba(24, 24, 27, 0.45)',
-    '--cn-tile': 'linear-gradient(180deg, #ffffff 0%, #f8f8fa 100%)',
-    '--cn-tile-rim':
-      'inset 0 0 0 1px rgba(24, 24, 27, 0.07), inset 0 1px 0 rgba(255, 255, 255, 1), 0 4px 10px -5px rgba(24, 24, 27, 0.22)',
-    '--cn-cta': 'linear-gradient(180deg, #2c2c31 0%, #18181b 100%)',
+    '--cn-panel': 'rgba(255, 255, 255, 0.88)',
+    '--cn-solid': '#ffffff',
+    '--cn-edge': 'rgba(11, 14, 26, 0.12)',
+    '--cn-highlight': 'transparent',
+    '--cn-shadow': 'none',
+    '--cn-text': '#0b0e1a',
+    '--cn-muted': '#596179',
+    '--cn-hover': 'rgba(45, 91, 255, 0.08)',
+    '--cn-ring': '#2d5bff',
+    '--cn-tile': '#eef1f9',
+    '--cn-tile-rim': 'inset 0 0 0 1px rgba(11, 14, 26, 0.08)',
+    '--cn-cta': '#2d5bff',
     '--cn-cta-ink': '#ffffff',
-    '--cn-cta-shadow': 'inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 6px 14px -6px rgba(24, 24, 27, 0.45)',
-    '--cn-cta-hover': 'brightness(1.25)'
+    '--cn-cta-shadow': 'none',
+    '--cn-cta-hover': 'brightness(1.1)'
   }
 };
 
