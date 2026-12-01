@@ -1,7 +1,21 @@
 import { apps } from "../data/apps";
+import { HexagonPattern } from "@/components/ui/hexagon-pattern";
 import Section from "./Section";
 
 export default function Apps() {
+  return (
+    <div className="relative isolate overflow-hidden pb-4">
+      <HexagonPattern
+        radius={36}
+        gap={4}
+        className="-z-10 fill-ink/5 stroke-ink/10 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_50%,#000_30%,transparent_100%)]"
+      />
+      <AppsList />
+    </div>
+  );
+}
+
+function AppsList() {
   return (
     <Section
       id="apps"
