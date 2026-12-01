@@ -2,7 +2,7 @@ import { Dither } from "@/components/ui/dither"
 
 export default function Hero() {
   return (
-    <section className="relative isolate flex min-h-[560px] w-full flex-col items-center justify-center overflow-hidden px-6 pb-28 pt-[120px] text-center md:min-h-[680px] md:pb-24 md:pt-[150px]">
+    <section className="relative isolate flex min-h-[max(560px,100svh)] w-full flex-col items-center justify-center overflow-hidden px-6 pb-24 pt-[104px] text-center md:pb-24 md:pt-[150px]">
       <Dither
         pattern="horizon"
         colors={["var(--dither-low)", "var(--dither-mid)", "var(--dither-high)"]}
