@@ -1,8 +1,9 @@
 import { apps } from "../data/apps";
 import { HexagonPattern } from "@/components/ui/hexagon-pattern";
-import { useEffect, useState } from "react";
+import { useIsLight } from "@/lib/use-is-light";
 import SpecularButton from "@/components/ui/specular-button";
 import FlexCarousel from "@/components/ui/flex-carousel";
+import Pricing from "./Pricing";
 import Section from "./Section";
 
 export default function Apps() {
@@ -29,19 +30,9 @@ export default function Apps() {
           captureWheel={false}
         />
       </div>
+      <Pricing />
     </>
   );
-}
-
-function useIsLight() {
-  const read = () => document.documentElement.getAttribute("data-theme") === "light";
-  const [light, setLight] = useState(read);
-  useEffect(() => {
-    const mo = new MutationObserver(() => setLight(read()));
-    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    return () => mo.disconnect();
-  }, []);
-  return light;
 }
 
 function AppsList() {
