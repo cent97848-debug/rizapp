@@ -1,4 +1,5 @@
 import Apps from "./components/Apps";
+import Demo from "./components/Demo";
 import Faq from "./components/Faq";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
@@ -11,6 +12,7 @@ export default function App() {
       <Header />
       <main id="top">
         <Hero />
+        <Demo />
         <Apps />
         <Why />
         <Faq />

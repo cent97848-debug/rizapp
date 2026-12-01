@@ -29,6 +29,7 @@
   --color-cyan: #19b8ff;
   --color-indigo: #2d5bff;
   --color-violet: #7b4bff;
+  --color-primary: #2d5bff;
   --font-sans: "Bricolage Grotesque", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
   --ease-spring: cubic-bezier(0.34, 1.32, 0.5, 1);
 }
