@@ -72,8 +72,8 @@ interface AnchorProps {
 
 const THEMES: Record<string, Record<string, string>> = {
   dark: {
-    '--cn-panel': 'rgba(10, 13, 24, 0.82)',
-    '--cn-solid': '#0a0d18',
+    '--cn-panel': 'var(--void)',
+    '--cn-solid': 'var(--void)',
     '--cn-edge': 'rgba(236, 239, 247, 0.12)',
     '--cn-highlight': 'transparent',
     '--cn-shadow': 'none',
@@ -81,7 +81,7 @@ const THEMES: Record<string, Record<string, string>> = {
     '--cn-muted': '#8c94a8',
     '--cn-hover': 'rgba(45, 91, 255, 0.14)',
     '--cn-ring': '#19b8ff',
-    '--cn-tile': '#111729',
+    '--cn-tile': 'var(--void)',
     '--cn-tile-rim': 'inset 0 0 0 1px rgba(236, 239, 247, 0.08)',
     '--cn-cta': '#2d5bff',
     '--cn-cta-ink': '#ffffff',
@@ -89,8 +89,8 @@ const THEMES: Record<string, Record<string, string>> = {
     '--cn-cta-hover': 'brightness(1.12)'
   },
   light: {
-    '--cn-panel': 'rgba(255, 255, 255, 0.88)',
-    '--cn-solid': '#ffffff',
+    '--cn-panel': 'var(--void)',
+    '--cn-solid': 'var(--void)',
     '--cn-edge': 'rgba(11, 14, 26, 0.12)',
     '--cn-highlight': 'transparent',
     '--cn-shadow': 'none',
@@ -98,7 +98,7 @@ const THEMES: Record<string, Record<string, string>> = {
     '--cn-muted': '#596179',
     '--cn-hover': 'rgba(45, 91, 255, 0.08)',
     '--cn-ring': '#2d5bff',
-    '--cn-tile': '#eef1f9',
+    '--cn-tile': 'var(--void)',
     '--cn-tile-rim': 'inset 0 0 0 1px rgba(11, 14, 26, 0.08)',
     '--cn-cta': '#2d5bff',
     '--cn-cta-ink': '#ffffff',

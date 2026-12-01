@@ -57,7 +57,7 @@ function AppsList() {
                   textColor="var(--ink)"
                   lineColor={light ? "#2d5bff" : "#ffffff"}
                   baseColor={light ? "#0b0e1a" : "#8c94a8"}
-                  tint="var(--panel)"
+                  tint="var(--void)"
                   tintOpacity={1}
                   className="!shadow-none"
                   onClick={() =>
