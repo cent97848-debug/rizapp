@@ -12,7 +12,7 @@ export default function Apps() {
         <HexagonPattern
         radius={36}
         gap={4}
-        className="-z-10 fill-ink/[.03] stroke-ink/[.06] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_50%,#000_30%,transparent_100%)]"
+        className="-z-10 fill-ink/[.008] stroke-ink/[.02] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_50%,#000_30%,transparent_100%)]"
         />
         <AppsList />
       </div>
