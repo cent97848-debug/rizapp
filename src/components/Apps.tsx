@@ -1,6 +1,7 @@
 import { apps } from "../data/apps";
 import { HexagonPattern } from "@/components/ui/hexagon-pattern";
-import { ShimmerButton } from "@/components/ui/shimmer-button";
+import { useEffect, useState } from "react";
+import SpecularButton from "@/components/ui/specular-button";
 import FlexCarousel from "@/components/ui/flex-carousel";
 import Section from "./Section";
 
@@ -32,7 +33,19 @@ export default function Apps() {
   );
 }
 
+function useIsLight() {
+  const read = () => document.documentElement.getAttribute("data-theme") === "light";
+  const [light, setLight] = useState(read);
+  useEffect(() => {
+    const mo = new MutationObserver(() => setLight(read()));
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => mo.disconnect();
+  }, []);
+  return light;
+}
+
 function AppsList() {
+  const light = useIsLight();
   return (
     <Section
       id="apps"
@@ -49,9 +62,15 @@ function AppsList() {
               <h3 className="mb-1 mt-0.5 text-[17px] tracking-[-.01em] md:text-xl">{a.name}</h3>
               <p className="m-0 text-[14.5px] leading-normal text-mist md:text-base">{a.desc}</p>
               <div className="mt-auto flex flex-col gap-2 pt-3 md:mt-3 md:flex-row md:flex-wrap md:pt-0">
-                <ShimmerButton
-                  type="button"
-                  className="px-3.5 py-2 text-[13.5px] md:py-1.5 md:text-sm"
+                <SpecularButton
+                  size="sm"
+                  radius={12}
+                  textColor="var(--ink)"
+                  lineColor={light ? "#2d5bff" : "#ffffff"}
+                  baseColor={light ? "#0b0e1a" : "#8c94a8"}
+                  tint={light ? "#0b0e1a" : "#ffffff"}
+                  tintOpacity={0.05}
+                  className="!shadow-none"
                   onClick={() =>
                     a.external
                       ? window.open(a.href, "_blank", "noopener")
@@ -59,7 +78,7 @@ function AppsList() {
                   }
                 >
                   {a.label}
-                </ShimmerButton>
+                </SpecularButton>
               </div>
             </div>
           </div>
