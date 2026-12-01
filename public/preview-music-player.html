@@ -96,13 +96,31 @@ footer { padding: 20px 0 28px; color: var(--mist); font-size: 14px; border-top: 
 .vd-x { position: absolute; top: -46px; right: 0; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: rgba(23,23,23,.5); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); cursor: pointer; display: grid; place-items: center; }
 .vd-x svg { width: 20px; height: 20px; stroke: #fff; fill: none; stroke-width: 2; stroke-linecap: round; }
 @media (prefers-reduced-motion: reduce) { .vd-ov, .vd-box, .vd-play, .vd-dot, .vd-thumb img { transition: none; } }
+/* Breadcrumb (gaya Origin UI) */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.crumbs { padding-top: 26px; }
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--mist); }
+.crumbs li { display: inline-flex; align-items: center; gap: 4px; }
+.crumbs a { color: var(--mist); text-decoration: none; display: inline-flex; align-items: center; padding: 8px 4px; border-radius: 6px; transition: color .2s; }
+.crumbs a:hover { color: var(--ink); }
+.crumbs a:focus-visible { outline: 2px solid #19b8ff; outline-offset: 2px; }
+.crumbs svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.crumbs .sep svg { width: 14px; height: 14px; opacity: .6; }
+.crumbs [aria-current="page"] { color: var(--ink); font-weight: 500; padding: 8px 4px; }
+main .intro { padding-top: 24px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="index.html"><img id="logo" alt="">Rizz.Library</a>
-  <a class="back" href="index.html#apps">&larr; Semua aplikasi</a>
 </div></header>
+<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol>
+  <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="sr-only">Beranda</span></a></li>
+  <li class="sep" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></li>
+  <li><a href="index.html#apps">Aplikasi</a></li>
+  <li class="sep" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></li>
+  <li><span aria-current="page">Music Player IOS</span></li>
+</ol></div></nav>
 <main><div class="wrap">
   <section class="intro">
     <h1>Music Player IOS</h1>
