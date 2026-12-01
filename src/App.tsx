@@ -1,0 +1,21 @@
+import Apps from "./components/Apps";
+import Faq from "./components/Faq";
+import Footer from "./components/Footer";
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Why from "./components/Why";
+
+export default function App() {
+  return (
+    <>
+      <Header />
+      <main id="top">
+        <Hero />
+        <Apps />
+        <Why />
+        <Faq />
+      </main>
+      <Footer />
+    </>
+  );
+}

@@ -1,15 +1,10 @@
----
-import "../styles/global.css";
-interface Props { title: string; description: string }
-const { title, description } = Astro.props;
----
 <!doctype html>
 <html lang="id">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
+    <title>Rizz.Library | Aplikasi Android: pemutar musik, DAW, dan perekam layar</title>
+    <meta name="description" content="Aplikasi Android buatan sendiri: Music Player IOS untuk mendengarkan musik, Melvox V1 dan V2 (DAW) untuk membuat lagu, dan Screen Recorder untuk merekam layar." />
     <meta property="og:title" content="Rizz.Library: pemutar musik, DAW, dan perekam layar untuk Android" />
     <meta property="og:description" content="Dengarkan, buat, dan rekam musikmu langsung dari HP Android." />
     <meta name="twitter:card" content="summary" />
@@ -17,11 +12,12 @@ const { title, description } = Astro.props;
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet" />
-    <script is:inline>
+    <script>
       try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
     </script>
   </head>
   <body>
-    <slot />
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

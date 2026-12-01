@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Tema terang dipicu atribut data-theme="light" di <html> */
+@custom-variant light (&:where([data-theme=light], [data-theme=light] *));
+
+:root {
+  color-scheme: dark;
+  --void: #03040a;
+  --panel: #0a0d18;
+  --ink: #eceff7;
+  --mist: #8c94a8;
+  --line: rgba(236, 239, 247, 0.1);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --void: #f6f7fb;
+  --panel: #ffffff;
+  --ink: #0b0e1a;
+  --mist: #596179;
+  --line: rgba(11, 14, 26, 0.12);
+}
+
+@theme inline {
+  --color-void: var(--void);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-mist: var(--mist);
+  --color-line: var(--line);
+  --color-cyan: #19b8ff;
+  --color-indigo: #2d5bff;
+  --color-violet: #7b4bff;
+  --font-sans: "Bricolage Grotesque", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.5, 1);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply m-0 bg-void font-sans text-[17px] leading-[1.6] text-ink antialiased md:text-[18px];
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  :focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}

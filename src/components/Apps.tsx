@@ -1,0 +1,36 @@
+import { apps } from "../data/apps";
+import Section from "./Section";
+
+export default function Apps() {
+  return (
+    <Section
+      id="apps"
+      title="Semua aplikasi."
+      lede="Satu pemutar musik, dua DAW, dan satu perekam layar. Klik “Unduh” untuk membuka halaman rilis tiap aplikasi."
+    >
+      <div className="grid grid-cols-2 gap-x-[18px] md:gap-x-16">
+        {apps.map((a) => (
+          <div key={a.name} className="grid grid-cols-1 items-start gap-3 border-t border-line py-[22px] md:grid-cols-[52px_1fr] md:gap-5 md:py-[26px]">
+            <span className="size-[52px] rounded-[13.5px]">
+              <img src={a.icon} alt={a.name} className="block size-full rounded-[inherit]" />
+            </span>
+            <div className="flex flex-col">
+              <h3 className="mb-1 mt-0.5 text-[17px] tracking-[-.01em] md:text-xl">{a.name}</h3>
+              <p className="m-0 text-[14.5px] leading-normal text-mist md:text-base">{a.desc}</p>
+              <div className="mt-auto flex flex-col gap-2 pt-3 md:mt-3 md:flex-row md:flex-wrap md:pt-0">
+                <a
+                  href={a.href}
+                  target={a.external ? "_blank" : undefined}
+                  rel={a.external ? "noopener" : undefined}
+                  className="inline-block rounded-full border border-line px-2.5 py-2 text-center text-[13.5px] text-ink no-underline transition-colors hover:border-ink/30 hover:bg-ink/5 md:px-3.5 md:py-1.5 md:text-sm"
+                >
+                  {a.label}
+                </a>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </Section>
+  );
+}
