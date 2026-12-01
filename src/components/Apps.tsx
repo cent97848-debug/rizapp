@@ -1,5 +1,6 @@
 import { apps } from "../data/apps";
 import { HexagonPattern } from "@/components/ui/hexagon-pattern";
+import { ShimmerButton } from "@/components/ui/shimmer-button";
 import Section from "./Section";
 
 export default function Apps() {
@@ -32,14 +33,19 @@ function AppsList() {
               <h3 className="mb-1 mt-0.5 text-[17px] tracking-[-.01em] md:text-xl">{a.name}</h3>
               <p className="m-0 text-[14.5px] leading-normal text-mist md:text-base">{a.desc}</p>
               <div className="mt-auto flex flex-col gap-2 pt-3 md:mt-3 md:flex-row md:flex-wrap md:pt-0">
-                <a
-                  href={a.href}
-                  target={a.external ? "_blank" : undefined}
-                  rel={a.external ? "noopener" : undefined}
-                  className="inline-block rounded-full border border-line px-2.5 py-2 text-center text-[13.5px] text-ink no-underline transition-colors hover:border-ink/30 hover:bg-ink/5 md:px-3.5 md:py-1.5 md:text-sm"
+                <ShimmerButton
+                  type="button"
+                  shimmerColor="#19b8ff"
+                  background="#0b1020"
+                  className="px-3.5 py-2 text-[13.5px] md:py-1.5 md:text-sm"
+                  onClick={() =>
+                    a.external
+                      ? window.open(a.href, "_blank", "noopener")
+                      : window.location.assign(a.href)
+                  }
                 >
                   {a.label}
-                </a>
+                </ShimmerButton>
               </div>
             </div>
           </div>
