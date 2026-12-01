@@ -1,6 +1,7 @@
 import { apps } from "../data/apps";
 import { HexagonPattern } from "@/components/ui/hexagon-pattern";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
+import FlexCarousel from "@/components/ui/flex-carousel";
 import Section from "./Section";
 
 export default function Apps() {
@@ -48,6 +49,19 @@ function AppsList() {
             </div>
           </div>
         ))}
+      </div>
+      <div className="mt-14 h-[380px] md:mt-20 md:h-[520px]" aria-label="Galeri aplikasi">
+        <FlexCarousel
+          items={apps.map((a) => ({ src: a.icon, alt: a.name, title: a.name, subtitle: a.label === "Open" ? "Buka di browser" : "Android" }))}
+          preset="liquid"
+          intro="rise"
+          fit="square"
+          cardHeight={0.5}
+          radius={56}
+          gap={20}
+          focusOnClick={false}
+          captureWheel={false}
+        />
       </div>
     </Section>
   );
