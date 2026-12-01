@@ -8,7 +8,7 @@ export default function Demo() {
       className="mx-auto w-[min(1080px,100%-48px)] pt-16 md:pt-24"
     >
       <HeroVideoDialog
-        className="block"
+        className="block [&>button]:block [&>button]:w-full"
         animationStyle="from-center"
         videoSrc="/preview-terang.mp4"
         thumbnailSrc="/preview-terang-poster.jpg"

@@ -35,8 +35,6 @@ function AppsList() {
               <div className="mt-auto flex flex-col gap-2 pt-3 md:mt-3 md:flex-row md:flex-wrap md:pt-0">
                 <ShimmerButton
                   type="button"
-                  shimmerColor="#19b8ff"
-                  background="#0b1020"
                   className="px-3.5 py-2 text-[13.5px] md:py-1.5 md:text-sm"
                   onClick={() =>
                     a.external

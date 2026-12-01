@@ -34,8 +34,8 @@
   --ease-spring: cubic-bezier(0.34, 1.32, 0.5, 1);
 }
 
-/* Animasi untuk ShimmerButton */
-@theme {
+/* Animasi untuk ShimmerButton (inline supaya var(--speed) dibaca dari tombol, bukan :root) */
+@theme inline {
   --animate-shimmer-slide: shimmer-slide var(--speed) ease-in-out infinite alternate;
   --animate-spin-around: spin-around calc(var(--speed) * 2) infinite linear;
 
