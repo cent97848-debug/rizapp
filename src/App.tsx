@@ -12,8 +12,8 @@ export default function App() {
       <Header />
       <main id="top">
         <Hero />
-        <Demo />
         <Apps />
+        <Demo />
         <Why />
         <Faq />
       </main>
