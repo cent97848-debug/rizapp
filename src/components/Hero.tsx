@@ -1,7 +1,14 @@
+import { Dither } from "@/components/ui/dither"
+
 export default function Hero() {
   return (
-    <div className="mx-auto w-[min(1080px,100%-48px)] pb-[30px] pt-[120px] text-center md:pt-[150px]">
-      <h1 className="mx-auto m-0 max-w-[13ch] text-[clamp(44px,8vw,92px)] font-extrabold leading-[.98] tracking-[-.035em]">
+    <section className="relative isolate flex min-h-[560px] w-full flex-col items-center justify-center overflow-hidden px-6 pb-28 pt-[120px] text-center md:min-h-[680px] md:pb-24 md:pt-[150px]">
+      <Dither
+        pattern="horizon"
+        colors={["var(--dither-low)", "var(--dither-mid)", "var(--dither-high)"]}
+        className="-z-10 [--dither-high:#9fe6ff] [--dither-low:#1a1f6b] [--dither-mid:#2d5bff] light:[--dither-high:#3a2bd6] light:[--dither-low:#cfd8ff] light:[--dither-mid:#6f84ff]"
+      />
+      <h1 className="m-0 mx-auto max-w-[13ch] text-[clamp(44px,8vw,92px)] font-extrabold leading-[.98] tracking-[-.035em]">
         Dengar dan buat musik dari HP.
       </h1>
       <p className="mx-auto mt-[26px] max-w-[34em] text-[19px] text-mist">
@@ -15,6 +22,6 @@ export default function Hero() {
           Lihat aplikasi
         </a>
       </div>
-    </div>
-  );
+    </section>
+  )
 }
