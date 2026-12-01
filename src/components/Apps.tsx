@@ -6,14 +6,29 @@ import Section from "./Section";
 
 export default function Apps() {
   return (
-    <div className="relative isolate overflow-hidden pb-4">
-      <HexagonPattern
+    <>
+      <div className="relative isolate overflow-hidden pb-4">
+        <HexagonPattern
         radius={36}
         gap={4}
         className="-z-10 fill-ink/5 stroke-ink/10 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_50%,#000_30%,transparent_100%)]"
-      />
-      <AppsList />
-    </div>
+        />
+        <AppsList />
+      </div>
+      <div className="mx-auto mt-14 h-[380px] w-[min(1080px,100%-48px)] md:mt-20 md:h-[520px]" aria-label="Galeri aplikasi">
+        <FlexCarousel
+          items={apps.map((a) => ({ src: a.icon, alt: a.name, title: a.name, subtitle: a.label === "Open" ? "Buka di browser" : "Android" }))}
+          preset="liquid"
+          intro="rise"
+          fit="square"
+          cardHeight={0.5}
+          radius={56}
+          gap={20}
+          focusOnClick={false}
+          captureWheel={false}
+        />
+      </div>
+    </>
   );
 }
 
@@ -49,19 +64,6 @@ function AppsList() {
             </div>
           </div>
         ))}
-      </div>
-      <div className="mt-14 h-[380px] md:mt-20 md:h-[520px]" aria-label="Galeri aplikasi">
-        <FlexCarousel
-          items={apps.map((a) => ({ src: a.icon, alt: a.name, title: a.name, subtitle: a.label === "Open" ? "Buka di browser" : "Android" }))}
-          preset="liquid"
-          intro="rise"
-          fit="square"
-          cardHeight={0.5}
-          radius={56}
-          gap={20}
-          focusOnClick={false}
-          captureWheel={false}
-        />
       </div>
     </Section>
   );
